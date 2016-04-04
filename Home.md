@@ -2,6 +2,8 @@
 
 ## Design  
 ### Proto Graph  
+[see here](https://github.com/johnarseal/IWE/blob/master/design/Issue%20Workflow%20Explorer.svg)
+can be edited on [process on](https://www.processon.com/apps/5701df77e4b0dcddf95b345d)
 
 ### Intro  
 Use Selectors to narrow down a subset of issues  
