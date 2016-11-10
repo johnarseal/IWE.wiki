@@ -2,9 +2,7 @@ The data is fetched from Bugzilla dump
 
 We process it to the following schema
 
-+--------------+------------------+------+-----+--------------------------+
 | Field        | Type             | Null | Key | Example                  |
-+--------------+------------------+------+-----+--------------------------+
 | pk           | int(10) unsigned | NO   | PRI | Primary Key              |
 | bugId        | int(10) unsigned | NO   | UNI |                          |
 | transition   | varchar(80)      | NO   |     | UNCONFIRMED NEW RESOLVED |
@@ -21,4 +19,4 @@ We process it to the following schema
 | resolve_time | datetime         | YES  |     |                          |
 | component    | varchar(64)      | YES  | MUL |                          |
 
-The transition field has at most 6 statuses. We filter issues that experienced prolonged status sequence. Issues that have at most 6 statuses cover over 95% issues overall.
+The transition sequence has at most 6 statuses. We filter issues that experienced prolonged status sequence. Issues that experienced at most 6 statuses cover over 95% issues overall.
